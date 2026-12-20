@@ -1,0 +1,32 @@
+2026-12-20 12:19:26 PRETTY_NAME="CoreELEC (official): 22.0-Piers_nightly_20261220"
+1/6    1080p    H.264
+8.1s decoder=ammvdec_h264-00 hdmi=1080p24hz axis=[120 96 759 455] afbc=0 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+14.1s decoder=ammvdec_h264-00 hdmi=1080p24hz axis=[120 96 759 455] afbc=0 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+2/6    1080p    HEVC
+8.1s decoder=amvdec_h265 hdmi=1080p24hz axis=[120 96 759 455] afbc=1 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+14.1s decoder=amvdec_h265 hdmi=1080p24hz axis=[120 96 759 455] afbc=1 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+3/6    1080p    AV1
+8.0s decoder=amvdec_av1 hdmi=1080p24hz axis=[120 96 759 455] afbc=1 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+14.0s decoder=amvdec_av1 hdmi=1080p24hz axis=[120 96 759 455] afbc=1 double_write=0 vskip=1 hskip=0 scaler=1920x540 hphase=0x1800000 vphase=0x1800000
+4/6    2160p    H.264
+8.1s decoder=ammvdec_h264-00 hdmi=2160p24hz axis=[240 192 1519 911] afbc=0 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+14.1s decoder=ammvdec_h264-00 hdmi=2160p24hz axis=[240 192 1519 911] afbc=0 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+5/6    2160p    HEVC
+8.1s decoder=amvdec_h265 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+14.1s decoder=amvdec_h265 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+6/6    2160p    AV1
+8.2s decoder=amvdec_av1 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+14.2s decoder=amvdec_av1 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+Complete
+
+AFBC mode register reads during the visual comparison on the same build
+1080p HEVC
+[  304.763224] VPU[0x4841]=0x330880cc
+[  310.283274] VPU[0x4841]=0x330880cc
+1080p AV1
+[  325.476356] VPU[0x4841]=0x330880cc
+[  331.497303] VPU[0x4841]=0x330880cc
+2160p HEVC
+[  367.296957] VPU[0x4841]=0x330880cc
+2160p AV1
+[  396.992180] VPU[0x4841]=0x330880cc

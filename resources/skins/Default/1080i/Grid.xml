@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <controls>
+    <control type="videowindow" id="10">
+      <left>120</left>
+      <top>96</top>
+      <width>640</width>
+      <height>360</height>
+    </control>
+    <control type="label" id="20">
+      <left>120</left>
+      <top>485</top>
+      <width>1200</width>
+      <height>90</height>
+      <font>font30_title</font>
+      <textcolor>FFFFFFFF</textcolor>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,67 @@
+Homatics Box R 4K Plus | 4K HEVC quick test
+2026-12-20 12:18:56 PRETTY_NAME="CoreELEC (official): 22.0-Piers_nightly_20261220"
+1/1    2160p    HEVC
+8.1s decoder=amvdec_h265 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+14.1s decoder=amvdec_h265 hdmi=2160p24hz axis=[240 192 1519 911] afbc=1 double_write=0 vskip=2 hskip=0 scaler=3840x720 hphase=0x1800000 vphase=0x1000000
+Complete
+
+Separate 72-second HEVC run on the same build
+Each block gives the local time, AFBC mode register, test stage, HDMI mode,
+video axis, force_skip_count, min_skip_ratio, video_state and decoder counters.
+
+12:17:29
+[  423.963758] VPU[0x4841]=0x330880cc
+original 2160p24hz 240 192 1519 911 force_skip_cnt:0xff, 0xff, 0xff(bit8: hskip, bit0-7: vskip) 1250
+afbc:1 double_write:0.
+frame parameters: pic_in_height 720.
+frame parameters: VPP_line_in_length_ 3840.
+vscale_skip_count 2.
+hscale_skip_count 0.
+hscale phase step 0x1800000.
+vscale phase step 0x1000000.
+  frame count : 107
+   drop count : 0
+fra err count : 0
+ hw err count : 0
+12:17:50
+[  444.996499] VPU[0x4841]=0x330880ff
+comparison 2160p24hz 240 192 1519 911 force_skip_cnt:0x101, 0xff, 0xff(bit8: hskip, bit0-7: vskip) 1500
+afbc:1 double_write:0.
+frame parameters: pic_in_height 1080.
+frame parameters: VPP_line_in_length_ 1920.
+vscale_skip_count 1.
+hscale_skip_count 1.
+hscale phase step 0x1800000.
+vscale phase step 0x1800000.
+  frame count : 612
+   drop count : 0
+fra err count : 0
+ hw err count : 0
+12:18:14
+[  468.328895] VPU[0x4841]=0x330880ff
+end comparison 2160p24hz 240 192 1519 911 force_skip_cnt:0x101, 0xff, 0xff(bit8: hskip, bit0-7: vskip) 1500
+afbc:1 double_write:0.
+frame parameters: pic_in_height 1080.
+frame parameters: VPP_line_in_length_ 1920.
+vscale_skip_count 1.
+hscale_skip_count 1.
+hscale phase step 0x1800000.
+vscale phase step 0x1800000.
+  frame count : 1172
+   drop count : 0
+fra err count : 0
+ hw err count : 0
+12:18:15
+[  469.344704] VPU[0x4841]=0x330880cc
+restored 2160p24hz 240 192 1519 911 force_skip_cnt:0xff, 0xff, 0xff(bit8: hskip, bit0-7: vskip) 1250
+afbc:1 double_write:0.
+frame parameters: pic_in_height 720.
+frame parameters: VPP_line_in_length_ 3840.
+vscale_skip_count 2.
+hscale_skip_count 0.
+hscale phase step 0x1800000.
+vscale phase step 0x1000000.
+  frame count : 1197
+   drop count : 0
+fra err count : 0
+ hw err count : 0
